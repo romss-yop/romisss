@@ -1,0 +1,99 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box ;
+}
+
+
+
+
+body{font-family: "Trochut", 
+	sans-serif;
+	background-color:rgb(210, 180, 140);
+	padding: 40px 20px;
+
+}
+
+.tarjeta{
+	width: 100%;
+	max-width: 800px;
+	background: white;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 4px 10px rgb(0, 0, 0 / 1.0);
+	margin: 350px;
+	padding: 20px;
+}
+
+.banner{
+	width: 100px;
+	height: 280px;
+	background-size: cover;
+	background-position: center top;
+
+}
+
+.contenido{
+	text-align: center;
+	padding: 0 40px 25px;
+	position: relative;
+
+}
+
+.avatar{
+	width: 150px;
+	height: 150px;
+	border-radius: 50px;
+	border: 5px solid white;
+	object-fit: cover;
+	margin-top: -65px;
+	margin-top: 15px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 1.0);
+
+
+}
+
+h2{
+	font-size: 24px;
+	margin-bottom: 15px;
+	color:#6f4e37;
+ 	text-align: center;
+}
+
+p{
+	color: black;
+	font-size: 14px;
+	line-height: 1.6;
+	margin-bottom: 20px;
+	text-align: center;
+}
+
+.botones button:hover {
+	background-color: mediumpurple;
+}
+
+footer{
+	background-color:#6f4e37;
+	color: white;
+ 	text-align: center;
+	padding: 12px;
+	font-size: 13px;
+}
+ /*Centrar el boton*/
+
+.contenedor a{
+	display: inline-flex;
+	text-align: center;
+	margin-top: 30px;
+	margin-bottom: 30px;
+	width: 100%;
+}
+
+.contenedor a{
+	display: inline-block;
+	background-color: #6f4e37;
+	color: white;
+	text-decoration: none;
+	padding: 12px 15px;
+	font-size: 13px;
+	border-radius: 4px;
+}

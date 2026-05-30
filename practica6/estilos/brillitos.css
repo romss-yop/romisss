@@ -1,0 +1,60 @@
+body{
+
+	background: url("../img/fondo.png");
+	font-family: verdana;
+}
+
+div{
+	background: white;
+	width: 70%;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 20px;
+	border: 1 px solid gray;
+}
+
+/*Centrar titulo y justificar
+ parrafos en cajaprincipal*/
+
+ .cajaprincipal h2 { 
+ 	text-align: center;
+  }
+
+  .cajaprincipal p{
+  	text-align: justify;
+  }
+
+  /*centrar todo el texto de cajafinal*/
+
+  .cajafinal{
+  	text-align: center;
+  }
+
+
+  div:hover{
+  	background: black;
+    color: white;
+    border: 1px solid white;
+    
+  }
+
+ /*Centrar el boton*/
+
+.contenedor a{
+	display: inline-flex;
+	text-align: center;
+	margin-top: 30px;
+	margin-bottom: 30px;
+
+}
+
+.contenedor a{
+	display: inline-block;
+	background: black;
+		color: white;
+	text-decoration: none;
+	padding: 12px 15px;
+	font-size: 13px;
+	border-radius: 4px;
+	transition: 0.5s;
+}

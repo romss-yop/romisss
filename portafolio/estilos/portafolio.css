@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 400px;
+    background: url("../img/rauw portada.jpg") skyblue; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+main {
+    width: 100%;
+    padding: 35px;
+    background: white;
+    text-align: center;
+}
+
+main .foto {
+    width: 160px;
+    height: 160px;
+    background: mediumpurple;
+    border-radius: 50%; 
+    border:5px solid mediumpurple; 
+    margin: -100px auto 20px auto; 
+}
+
+main .foto img {
+    width: 100%;
+    height: 100%; 
+    border-radius: 50%;
+   
+}
+
+.botones-practicas a{
+    display: inline-block;
+    background: mediumpurple;
+    padding: 15px;
+    margin: 20px;
+    font-family: verdana;
+    color:white;
+    text-decoration: none;
+
+
+}
+.contenedor {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    border-radius: 30px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+
+
+footer{
+    background: mediumpurple;
+    text-align: center;
+    padding: 20px;
+
+}
+
+
+footer .rs a:hover{
+    color: white;
+    font-size: 30px;
+
+}
+
+footer .rs a:{
+    color: black;
+    margin: 5px;
+    margin-top: 5px;
+}
